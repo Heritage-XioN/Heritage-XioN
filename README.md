@@ -13,7 +13,7 @@
 
 <p align="center">
   Systems engineer focused on low-level architecture, high-throughput concurrent runtimes, and distributed infrastructure.<br/>
-  Building robust, zero-cost abstractions with <b>Rust</b>, <b>Go</b>, and Linux systems primitives.
+  Building robust, zero-cost abstractions with <b>Rust</b> and <b>Go</b>.
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,go,c,cpp,py,ts,postgres,redis,docker,linux,githubactions,git" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=rust,go,py,ts,githubactions,git" alt="Tech Stack" />
   </a>
 </div>
 
